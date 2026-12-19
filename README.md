@@ -8,6 +8,8 @@ I build mobile apps for live communication and offline work. I use Flutter for t
 
 ### WebRTC · One-to-one video and audio calls
 
+![WebRTC incoming call, live video with PiP, and in-call chat screens](assets/webrtc.jpg)
+
 [Watch the demo](https://drive.google.com/file/d/1uEESGsn_JKzqPaayT0LdlqGPnM4jiTsp/view?usp=sharing) · [View source and call flow](https://github.com/MeetVaghela1911/webrtc_project)
 
 I built this demo to explore how two phones establish a call and keep their controls in sync. Firestore handles signaling, while a WebRTC data channel carries chat messages and mute updates directly between devices. BLoC tracks call state, and Kotlin handles Android picture-in-picture and ringtones.
