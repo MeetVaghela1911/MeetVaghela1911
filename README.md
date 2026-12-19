@@ -1,26 +1,29 @@
-<h1 align="center">Hey 👋, I'm Meet</h1>
+# Meet Vaghela
 
+**Flutter developer · Dart & Kotlin**
 
-- 👨‍💻 I'm a passionate Application developer from India
+I build mobile apps for live communication and offline work. I use Flutter for the interface and Kotlin when I need Android features like picture-in-picture during a video call.
 
-- 🌱 I’m currently learning **Android with Kotlin & jetpack compose**
+## Selected projects
 
-- 📫 How to reach me **vaghelameet1911@gmail.com**
+### WebRTC · One-to-one video and audio calls
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/meet-vaghela-8ab3b7267/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/meet-vaghela-8ab3b7267/" height="30" width="40" style="margin-right: 50;"/></a>
-</p>
+[Watch the demo](https://drive.google.com/file/d/1uEESGsn_JKzqPaayT0LdlqGPnM4jiTsp/view?usp=sharing) · [View source and call flow](https://github.com/MeetVaghela1911/webrtc_project)
 
-<h3 align="left">You con also vist :</h3>
-<p align="left">
-<a href="https://leetcode.com/meet1911/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/meet1911/" height="30" width="40" /></a>
-</p>
+I built this demo to explore how two phones establish a call and keep their controls in sync. Firestore handles signaling, while a WebRTC data channel carries chat messages and mute updates directly between devices. BLoC tracks call state, and Kotlin handles Android picture-in-picture and ringtones.
 
+### Nexora · AI chat
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40" style="margin-right: 10px;"/></a> 
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" style="margin-right: 10px;" /> </a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+![Nexora sign-in and chat screens](assets/nexora.webp)
 
+Nexora streams replies from multiple NVIDIA NIM models as they arrive. I used Dio to handle server-sent events and Hive to keep previous conversations searchable offline. Firebase handles sign-in and syncs chat history across devices.
+
+### Stitch · Tailoring shop management
+
+![Stitch dashboard with deliveries, orders and payments](assets/stitch.webp)
+
+Stitch helps tailors reuse a returning customer’s measurements, schedule deliveries and track outstanding payments. I used Isar to keep orders available offline and added cloud sync and support for 11 languages.
+
+---
+
+[Browse my repositories](https://github.com/MeetVaghela1911?tab=repositories)
